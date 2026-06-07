@@ -1,0 +1,8 @@
+Thissoftware helpsyoutotrackalthe productsofmedicalshopmoreover it'samedical
+shopaccountingsoftware. Flexible andadaptive software suitedtomedicalshopsor stores
+or pharmaciesofany size.
+User interface:
+Somethingthroughwhichusercommunicate withsystem.
+There wilbe twouseracceptingSystem
+Manager: WhowilactAsAdministrator
+Other Staff: Whowilaccessingthe Syste
